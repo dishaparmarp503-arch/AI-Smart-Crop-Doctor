@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+scans.db
+scans.db-journal
+scans.db-wal
+scans.db-shm
+uploads/
+dataset/
+PlantVillage/
+.DS_Store
